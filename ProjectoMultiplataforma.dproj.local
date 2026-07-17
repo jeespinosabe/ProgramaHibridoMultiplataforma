@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/07/17 11:29:00.000.313,=C:\Users\jesus\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/07/17 11:31:06.000.321,C:\Users\jesus\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\FORMULARIOS\Forma_Principal.dfm</Transaction>
+    <Transaction>2026/07/17 11:31:06.000.321,C:\Users\jesus\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\FORMULARIOS\Forma_Principal.pas</Transaction>
+    <Transaction>2026/07/17 11:32:11.000.425,C:\Users\jesus\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\ProjectoMultiplataforma.dproj</Transaction>
+    <Transaction>2026/07/17 11:54:23.000.763,=C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\Unit1.pas</Transaction>
+    <Transaction>2026/07/17 11:55:45.000.491,C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\Unit1.dfm=C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\FORMULARIOS\Forma_LCD.dfm</Transaction>
+    <Transaction>2026/07/17 11:55:45.000.491,C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\Unit1.pas=C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\FORMULARIOS\Forma_LCD.pas</Transaction>
+  </Transactions>
+</BorlandProject>
