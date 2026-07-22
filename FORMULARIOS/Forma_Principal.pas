@@ -46,7 +46,7 @@ uses Forma_LCD;
 procedure TFormaPrincipal.BitBtn1Click(Sender: TObject);
 begin
   try
-        ShellExecute(FormaLCD.handle,nil,pChar('C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\TxtCiscoScript\reglas-semanticas.txt'),nil,nil,sw_shownormal);
+        ShellExecute(FormaLCD.handle,nil,pChar(ExtractFilePath(Application.ExeName)+'..\..\TxtCiscoScript\reglas-semanticas.txt'),nil,nil,sw_shownormal);
     except
           ShowMessage('No se ha encontrado el texto');
     end;
@@ -55,7 +55,7 @@ end;
 procedure TFormaPrincipal.BitBtn2Click(Sender: TObject);
 begin
   try
-        ShellExecute(FormaLCD.handle,nil,pChar('C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\TxtCiscoScript\codigo_intermedio_ciscoscript.txt'),nil,nil,sw_shownormal);
+        ShellExecute(FormaLCD.handle,nil,pChar(ExtractFilePath(Application.ExeName)+'..\..\TxtCiscoScript\codigo_intermedio_ciscoscript.txt'),nil,nil,sw_shownormal);
     except
           ShowMessage('No se ha encontrado la App');
     end;
@@ -75,7 +75,7 @@ begin
   try
     ShellExecute(FormaLCD.Handle, nil,
       'java',
-      PChar('-jar "C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\ARBOL EXPRESION JAVA\ArbolExpresiones.jar"'),
+      PChar('-jar "'+ExtractFilePath(Application.ExeName)+'..\..\ARBOL EXPRESION JAVA\ArbolExpresiones.jar"'),
       nil, SW_SHOWNORMAL);
   except
     showMessage('No se encontro la aplicacion');

@@ -48,10 +48,10 @@ end;
 
 procedure TFormaLCD.btnExportarClick(Sender: TObject);
 begin
-  try
-    prog:='C:\Users\jesus\Downloads'+editPrograma.Text+'.asm';
+try
+    prog:=ExtractFilePath(Application.ExeName)+'..\..\'+editPrograma.Text+'.asm';
     mensaje:=editTexto.text;
-    if (length(prog)<>0) AND (Length(mensaje)<>0) THEN
+    if (length(editPrograma.Text)<>0) AND (Length(mensaje)<>0) THEN
     BEGIN
       emu86:='.MODEL SMALL'+ENTER+
       '.STACK'+ENTER+
@@ -70,7 +70,7 @@ begin
       Rewrite(Archivo);
       Write(Archivo,emu86);
       laHora.Caption:='Hora de envío '+TimeToStr(now);
-      sndPlaySound('C:\Users\jesus\Desktop\Tecnológico\Septimo semestre\Leng. y Aut. II\PROYECTO HIBRIDO MULTIPLATAFORMA\SONIDOS\new-notification-022-370046.wav',
+      sndPlaySound(PChar(ExtractFilePath(Application.ExeName)+'..\..\SONIDOS\new-notification-022-370046.wav'),
       SND_FILENAME or SND_ASYNC);
       closeFile(Archivo);
       memoAsm.lines.LoadFromFile(prog);
